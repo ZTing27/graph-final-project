@@ -1,0 +1,22 @@
+# 虛擬環境與快取
+.venv/
+venv/
+__pycache__/
+*.pyc
+.idea/
+
+# 由 load_designs.py 產生的中間檔（可重新產生）
+graphs/
+
+# 資料集：請依 README 從課程 repo 或 Zenodo 取得，放在 openabc_data/
+# 若確認檔案都小於 100 MB 且授權允許轉載，可刪除下一行
+openabc_data/
+
+# 暫存
+*.tmp
+.DS_Store
+
+# local-only helper scripts
+inspect_labels.py
+inspect_stats.py
+check_parts.py
